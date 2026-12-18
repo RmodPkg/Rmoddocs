@@ -1,0 +1,28 @@
+pandoc: 3.9.0.2
+pkgdown: 2.2.1
+pkgdown_sha: ~
+articles:
+  blocks: blocks.html
+  multidim: multidim.html
+  preproc: preproc.html
+  Rmod: Rmod.html
+  runtime_cond: runtime_cond.html
+  articles/web_blocks: web_blocks.html
+  articles/web_bounds: web_bounds.html
+  articles/web_calib_part: web_calib_part.html
+  articles/web_faq: web_faq.html
+  articles/web_get_started: web_get_started.html
+  articles/web_importmod: web_importmod.html
+  articles/web_multidim: web_multidim.html
+  articles/web_preproc: web_preproc.html
+  articles/web_refactoring: web_refactoring.html
+  articles/web_runtime_cond: web_runtime_cond.html
+  articles/web_speed: web_speed.html
+  articles/web_sugar: web_sugar.html
+  articles/web_troubleshoot: web_troubleshoot.html
+  articles/web_unanticipated: web_unanticipated.html
+  articles/web_underhood: web_underhood.html
+last_built: 2026-12-18T10:15Z
+urls:
+  reference: https://rmodpkg.github.io/Rmoddocs/reference
+  article: https://rmodpkg.github.io/Rmoddocs/articles
