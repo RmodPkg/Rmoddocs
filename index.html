@@ -95,10 +95,10 @@ install.packages(
 ) -->
 <div class="sourceCode" id="cb1"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="co"># Download latest release version</span></span>
-<span><span class="fu">remotes</span><span class="fu">::</span><span class="fu">install_github</span><span class="op">(</span><span class="st">"RmodPkg/Rmod@v0.3.0"</span>, dependencies <span class="op">=</span> <span class="cn">TRUE</span><span class="op">)</span></span>
+<span><span class="fu">remotes</span><span class="fu">::</span><span class="fu"><a href="https://remotes.r-lib.org/reference/install_github.html" class="external-link">install_github</a></span><span class="op">(</span><span class="st">"RmodPkg/Rmod@v0.3.0"</span>, dependencies <span class="op">=</span> <span class="cn">TRUE</span><span class="op">)</span></span>
 <span></span>
 <span><span class="co"># Download current development version</span></span>
-<span><span class="fu">remotes</span><span class="fu">::</span><span class="fu">install_github</span><span class="op">(</span><span class="st">"RmodPkg/Rmod"</span>, dependencies <span class="op">=</span> <span class="cn">TRUE</span><span class="op">)</span></span></code></pre></div>
+<span><span class="fu">remotes</span><span class="fu">::</span><span class="fu"><a href="https://remotes.r-lib.org/reference/install_github.html" class="external-link">install_github</a></span><span class="op">(</span><span class="st">"RmodPkg/Rmod"</span>, dependencies <span class="op">=</span> <span class="cn">TRUE</span><span class="op">)</span></span></code></pre></div>
 <p>For dependencies and recommended packages see the <code>DESCRIPTION</code> file.<a class="footnote-ref" tabindex="0" data-bs-toggle="popover" data-bs-content="&lt;p&gt;Using &lt;code&gt;dependencies = TRUE&lt;/code&gt; will in addition also install the dependencies listed in the &lt;code&gt;Suggests&lt;/code&gt; field.&lt;/p&gt;"><sup>1</sup></a> Compiling Rmod files using C++ requires a compiler with (at least) C++17 support.<a class="footnote-ref" tabindex="0" data-bs-toggle="popover" data-bs-content="&lt;p&gt;Windows users should have Rtools installed.&lt;/p&gt;"><sup>2</sup></a></p>
 <p>An (optional) <a href="https://github.com/RmodPkg/vscode-Rmod" class="external-link">extension</a> for VS Code and Positron is available in Visual Studio Marketplace and Open VSX (search in-app for “Rmod”).</p>
 </div>
@@ -247,7 +247,7 @@ Your browser can’t play this video.
 <li><label><input type="checkbox" checked>Run-time conditional branching</label></li>
 <li><label><input type="checkbox" checked>Occasionally binding constraints [<em>experimental</em>]</label></li>
 <li><label><input type="checkbox" checked>Stochastic shocks via extended path</label></li>
-<li><label><input type="checkbox" checked>Multi-dimensional variables [<em>basic</em>]</label></li>
+<li><label><input type="checkbox" checked>Multi-dimensional variables</label></li>
 <li><label><input type="checkbox" checked>Asymmetric multi-dimensional variable definitions</label></li>
 <li><label><input type="checkbox" checked>Reduce functions for multi-dimensional variables</label></li>
 <li><label><input type="checkbox" checked>Handle integrals and partial expectations</label></li>

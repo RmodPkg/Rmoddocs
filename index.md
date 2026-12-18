@@ -226,7 +226,7 @@ Occasionally binding constraints \[*experimental*\]
 
 Stochastic shocks via extended path
 
-Multi-dimensional variables \[*basic*\]
+Multi-dimensional variables
 
 Asymmetric multi-dimensional variable definitions
 
